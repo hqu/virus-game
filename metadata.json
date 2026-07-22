@@ -1,0 +1,6 @@
+{
+  "name": "Network SIR Epidemic Simulation",
+  "description": "Interactive graph network generator and SIR virus spread simulation game for 25 students with animated message passing and dice roll mechanics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
